@@ -6,40 +6,90 @@
     {
       "title": "{{username}}@github",
       "fields": [
-        { "key": "Name", "value": "Um Yunsang" },
-        { "key": "Role", "value": "AI Systems · ML Engineer" },
-        { "key": "University", "value": "Dong-A University" },
-        { "key": "Location", "value": "Busan, Korea" },
-        { "key": "Core", "value": "Agents · LLM Compression · Interactive Media" }
+        {
+          "key": "Name",
+          "value": "Yunsang Um"
+        },
+        {
+          "key": "Lab",
+          "value": "ISLab, Pusan National University"
+        },
+        {
+          "key": "Status",
+          "value": "Preparing for graduate research"
+        },
+        {
+          "key": "Location",
+          "value": "Busan, Korea"
+        }
       ]
     },
     {
-      "title": "- Work",
+      "title": "- Research Interests",
       "fields": [
-        { "key": "UMMAYA", "value": "Public-Service AI Agent" },
-        { "key": "Orchestrator", "value": "Claude · GPT Development Plugin" },
-        { "key": "LG Aimers 8", "value": "AutoRound 4-bit · LB 0.6223" },
-        { "key": "DigitalPublishing", "value": "Three.js · WebGL · Editorial Web" },
-        { "key": "Range", "value": "Knowledge Graph · Quantum ML · Creative AI" }
+        {
+          "key": "Agents",
+          "value": "Long-horizon planning and tool use"
+        },
+        {
+          "key": "Memory",
+          "value": "Context and persistent memory"
+        },
+        {
+          "key": "Evaluation",
+          "value": "Reproducible agent evaluation"
+        },
+        {
+          "key": "Efficiency",
+          "value": "Efficient inference and model compression"
+        }
       ]
     },
     {
       "title": "- Contact & Profiles",
       "fields": [
-        { "key": "Email", "value": "dbstkd5865@gmail.com" },
-        { "key": "GitHub", "value": "@umyunsang" },
-        { "key": "HuggingFace", "value": "huggingface.co/umyunsang" },
-        { "key": "Instagram", "value": "@um_yun3" },
-        { "key": "W&B", "value": "@umyunsang" },
-        { "key": "Creative", "value": "@eom0am" }
+        {
+          "key": "Email",
+          "value": "dbstkd5865@gmail.com"
+        },
+        {
+          "key": "GitHub",
+          "value": "@umyunsang"
+        },
+        {
+          "key": "HuggingFace",
+          "value": "huggingface.co/umyunsang"
+        },
+        {
+          "key": "W&B",
+          "value": "@umyunsang"
+        }
       ]
     }
   ],
   "stats": {
     "title": "- GitHub Stats",
     "rows": [
-      { "left": { "key": "Repos", "value": "{{repos}}" }, "right": { "key": "Stars", "value": "{{stars}}" } },
-      { "left": { "key": "Commits", "value": "{{commits}}" }, "right": { "key": "PRs", "value": "{{prs}}" } }
+      {
+        "left": {
+          "key": "Repos",
+          "value": "{{repos}}"
+        },
+        "right": {
+          "key": "Stars",
+          "value": "{{stars}}"
+        }
+      },
+      {
+        "left": {
+          "key": "Commits",
+          "value": "{{commits}}"
+        },
+        "right": {
+          "key": "PRs",
+          "value": "{{prs}}"
+        }
+      }
     ]
   }
 }

@@ -21,4 +21,4 @@ LLM 에이전트의 계획, 도구 사용, 메모리와 재현 가능한 평가�
 
 ## Contact
 
-[Email](mailto:dbstkd5865@gmail.com) · [GitHub](https://github.com/umyunsang) · [Hugging Face](https://huggingface.co/umyunsang) · [Weights & Biases](https://wandb.ai/umyunsang)
+[Email](mailto:dbstkd5865@gmail.com) · [GitHub](https://github.com/umyunsang)
